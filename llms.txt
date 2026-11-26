@@ -1,13 +1,17 @@
 # Tebesa Dating
 
-> Tebesa Dating is a private dating bot and mini app inside Telegram for people in Ethiopia. No app to download, simple signup, and users' Telegram ID and username are never visible to others. Available in Amharic, English, Afaan Oromo, Tigrinya and Somali. For adults 18+.
+> Tebesa Dating is a private dating app for people in Ethiopia. Use it in Telegram, as an Android app (APK download on the website) or in any web browser. Sign-in is with Telegram, and users' Telegram ID and username are never visible to others. Available in Amharic, English, Afaan Oromo, Tigrinya and Somali. For adults 18+.
 
 ## Links
-- [Open the bot on Telegram](https://t.me/tebesadating_bot): start using Tebesa Dating
-- [Website](https://tebesadating.github.io/tebesa-site/): features, pricing and FAQ in English and Amharic
+- [Website (English)](https://tebesadating.github.io/tebesa-site/): features, Android download, pricing and FAQ
+- [Website (Amharic)](https://tebesadating.github.io/tebesa-site/am/): the same in Amharic
+- [Download the Android app](https://tebesadating.github.io/tebesa-site/download/tebesa-dating.apk): signed APK, SHA-256 checksum published on the website
+- [Open the bot on Telegram](https://t.me/tebesadating_bot)
+- [Web app](https://tebesadating.github.io/tebesa-web/)
+- [Privacy Policy](https://tebesadating.github.io/tebesa-site/privacy.html)
 
 ## Key facts
-- Runs entirely inside Telegram (bot + mini app), no download needed
+- Free to start: profile, 20 swipes a day, matching and chat
 - Languages: Amharic, English, Afaan Oromo, Tigrinya, Somali
 - Privacy: Telegram ID and username are never shown to other users
 - Tebesa Gold (optional): unlimited swipes and likes, undo last swipe, see who liked you, up to 3 messages per day before matching, stealth mode

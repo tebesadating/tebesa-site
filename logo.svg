@@ -1,0 +1,107 @@
+            <svg viewBox="0 0 700 330" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title id="h-title">Tebesa</title>
+  <desc id="h-desc">Two people join together to form a logo beside the word besa.</desc>
+
+  <defs>
+    <linearGradient id="h-pinkOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e90058"/>
+      <stop offset="48%" stop-color="#f21b45"/>
+      <stop offset="100%" stop-color="#ff8a00"/>
+    </linearGradient>
+
+    <linearGradient id="h-orangeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6a00"/>
+      <stop offset="55%" stop-color="#ff9d00"/>
+      <stop offset="100%" stop-color="#ffc21a"/>
+    </linearGradient>
+
+    <linearGradient id="h-wordGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d90059"/>
+      <stop offset="55%" stop-color="#f33b35"/>
+      <stop offset="100%" stop-color="#ff9a00"/>
+    </linearGradient>
+
+    <filter id="h-softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <!-- Centered Content Group -->
+  <g transform="translate(30, 0)">
+    <!-- LEFT PERSON: moves toward the center -->
+    <g filter="url(#h-softShadow)">
+      <circle cx="142" cy="63" r="28" fill="url(#h-pinkOrange)"/>
+      <path d="M65 246
+               C65 175 91 126 142 126
+               C188 126 220 157 230 194
+               C211 169 191 158 168 158
+               C144 158 126 172 119 195
+               L119 246
+               C119 258 111 266 98 266
+               C78 266 65 258 65 246Z"
+            fill="url(#h-pinkOrange)"/>
+      <!-- inner ribbon -->
+      <path d="M168 158
+               C201 158 220 180 220 205
+               C220 231 203 249 182 260
+               C171 266 160 259 160 248
+               C160 239 166 231 175 225
+               C185 218 190 211 190 202
+               C190 191 181 184 168 184
+               C151 184 140 193 134 205
+               C126 219 116 220 108 211
+               C101 203 104 190 113 180
+               C126 165 144 158 168 158Z"
+            fill="url(#h-pinkOrange)"/>
+    </g>
+
+    <!-- RIGHT PERSON: moves toward the center -->
+    <g filter="url(#h-softShadow)">
+      <circle cx="302" cy="63" r="28" fill="url(#h-orangeGold)"/>
+      <path d="M230 194
+               C240 157 272 126 318 126
+               C369 126 395 175 395 246
+               C395 258 382 266 362 266
+               C349 266 341 258 341 246
+               L341 195
+               C334 172 316 158 292 158
+               C269 158 249 169 230 194Z"
+            fill="url(#h-orangeGold)"/>
+      <!-- inner ribbon -->
+      <path d="M292 158
+               C316 158 334 165 347 180
+               C356 190 359 203 352 211
+               C344 220 334 219 326 205
+               C320 193 309 184 292 184
+               C279 184 270 191 270 202
+               C270 211 275 218 285 225
+               C294 231 300 239 300 248
+               C300 259 289 266 278 260
+               C257 249 240 231 240 205
+               C240 180 259 158 292 158Z"
+            fill="url(#h-orangeGold)"/>
+    </g>
+
+    <!-- Joining heart appears after the two halves meet -->
+    <path
+          d="M230 158
+             C247 139 274 139 292 158
+             C310 139 337 139 354 158
+             C376 183 359 213 334 233
+             L292 268
+             L250 233
+             C225 213 208 183 230 158Z"
+          fill="white"/>
+
+    <!-- Wordmark: appears after the emblem joins -->
+    <g>
+      <text x="415" y="225"
+            font-family="TebesaRounded, sans-serif"
+            font-size="132"
+            font-weight="700"
+            letter-spacing="-7"
+            fill="url(#h-wordGradient)">besa</text>
+    </g>
+  </g>
+
+</svg>

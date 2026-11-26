@@ -3,235 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tebesa Dating – Telegram Dating Bot for Ethiopia | ፍቅር ጓደኛ በቴሌግራም</title>
-<meta name="description" content="Tebesa Dating is a private Telegram dating bot for Ethiopia. No app to download, simple signup, your Telegram ID and username are never shown. Amharic, English, Afaan Oromo, Tigrinya and Somali. በቴሌግራም የፍቅር ጓደኛ ይፈልጉ።">
-<meta name="keywords" content="Tebesa Dating, Telegram dating bot, Ethiopia dating, Addis Ababa dating, Ethiopian dating app, Amharic dating, Oromo dating, Tigrinya dating, Somali dating, ፍቅር ጓደኛ, የፍቅር ጓደኛ መፈለጊያ, ዴቲንግ በቴሌግራም">
-<link rel="canonical" href="https://tebesadating.github.io/tebesa-site/">
-<meta name="robots" content="index, follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Tebesa Dating – Meet Ethiopian singles on Telegram, Android and web</title>
+<meta name="description" content="Tebesa is a private dating app for Ethiopia. Swipe, match and chat in Amharic, English, Afaan Oromo, Tigrinya or Somali. Free on Telegram, Android and the web. 18+.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#120d10">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Tebesa Dating – Telegram Dating Bot for Ethiopia">
-<meta property="og:description" content="No app to download. Simple signup. Your Telegram ID and username stay private. 5 languages.">
-<meta property="og:url" content="https://tebesadating.github.io/tebesa-site/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Tebesa Dating – Telegram Dating Bot for Ethiopia">
-<meta name="twitter:description" content="Private, multilingual dating inside Telegram. No app download.">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Tebesa Dating",
-      "url": "https://t.me/tebesadating_bot",
-      "description": "A private dating bot and mini app inside Telegram for people in Ethiopia. No download, simple signup, Telegram ID and username never visible to other users.",
-      "applicationCategory": "SocialNetworkingApplication",
-      "operatingSystem": "Any (runs inside Telegram)",
-      "inLanguage": ["am", "en", "om", "ti", "so"],
-      "audience": { "@type": "PeopleAudience", "requiredMinAge": 18 },
-      "offers": [
-        { "@type": "Offer", "name": "Gold Daily (1 day)", "price": "50", "priceCurrency": "ETB" },
-        { "@type": "Offer", "name": "Gold Weekly (7 days)", "price": "200", "priceCurrency": "ETB" },
-        { "@type": "Offer", "name": "Gold Monthly (30 days)", "price": "600", "priceCurrency": "ETB" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Tebesa Dating?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Tebesa Dating is a dating bot and mini app that runs inside Telegram. You swipe, match and chat without downloading any app." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need to download an app?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Tebesa works entirely inside Telegram. Open the bot at t.me/tebesadating_bot and start." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my Telegram username visible to other users?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Your Telegram ID and username are never shown to other users." }
-        },
-        {
-          "@type": "Question",
-          "name": "Which languages does Tebesa support?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Amharic, English, Afaan Oromo, Tigrinya and Somali." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does Tebesa Gold cost and how can I pay?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Gold costs 50 ETB per day, 200 ETB per week or 600 ETB per month. You can pay with Telebirr or with Telegram Stars (150, 450 or 1,150 Stars)." }
-        },
-        {
-          "@type": "Question",
-          "name": "What does Tebesa Gold include?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Unlimited swipes and likes, undo your last swipe, see who liked you, send up to 3 messages per day before matching, and a stealth mode for more private browsing." }
-        }
-      ]
-    }
-  ]
-}
-</script>
-
-<style>
-  :root { --bg:#120d10; --card:#1d171b; --text:#f4eef1; --muted:#b5a8af; --pink:#ff4f8b; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Ethiopic",sans-serif; line-height:1.6; }
-  .wrap { max-width:760px; margin:0 auto; padding:0 16px; }
-  header.hero { padding:56px 0 32px; text-align:center; }
-  h1 { font-size:2rem; margin:0 0 12px; line-height:1.25; }
-  h1 span { color:var(--pink); }
-  h2 { font-size:1.4rem; margin:36px 0 12px; }
-  h3 { font-size:1.05rem; margin:18px 0 4px; }
-  p { margin:0 0 12px; }
-  .muted { color:var(--muted); }
-  .btn.alt { background:transparent; color:var(--pink); border:2px solid var(--pink); margin-left:8px; }
-  .btn { display:inline-block; background:var(--pink); color:#fff; text-decoration:none; font-weight:700; padding:14px 28px; border-radius:999px; margin-top:8px; }
-  .card { background:var(--card); border-radius:16px; padding:16px 18px; margin:12px 0; }
-  ul { padding-left:20px; margin:8px 0; }
-  li { margin:6px 0; }
-  .prices { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
-  .price { background:var(--card); border-radius:16px; padding:16px; text-align:center; }
-  .price b { font-size:1.5rem; display:block; }
-  hr { border:0; border-top:1px solid #33292f; margin:48px 0 0; }
-  footer { padding:32px 0 48px; text-align:center; color:var(--muted); font-size:.9rem; }
-  a { color:var(--pink); }
-</style>
+<link rel="canonical" href="https://tebesadating.github.io/tebesa-site/">
+<link rel="alternate" hreflang="en" href="https://tebesadating.github.io/tebesa-site/">
+<link rel="alternate" hreflang="am" href="https://tebesadating.github.io/tebesa-site/am/">
+<link rel="alternate" hreflang="x-default" href="https://tebesadating.github.io/tebesa-site/">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tebesa Dating">
+<meta property="og:title" content="Tebesa Dating – Meet Ethiopian singles on Telegram, Android and web"><meta property="og:description" content="Tebesa is a private dating app for Ethiopia. Swipe, match and chat in Amharic, English, Afaan Oromo, Tigrinya or Somali. Free on Telegram, Android and the web. 18+.">
+<meta property="og:url" content="https://tebesadating.github.io/tebesa-site/"><meta property="og:image" content="https://tebesadating.github.io/tebesa-site/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tebesa Dating – Meet Ethiopian singles on Telegram, Android and web"><meta name="twitter:description" content="Tebesa is a private dating app for Ethiopia. Swipe, match and chat in Amharic, English, Afaan Oromo, Tigrinya or Somali. Free on Telegram, Android and the web. 18+.">
+<meta name="twitter:image" content="https://tebesadating.github.io/tebesa-site/og-image.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tebesa Dating", "url": "https://tebesadating.github.io/tebesa-site/", "logo": "https://tebesadating.github.io/tebesa-site/icon-512.png", "sameAs": ["https://t.me/tebesadating_bot"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Tebesa Dating", "url": "https://tebesadating.github.io/tebesa-site/", "inLanguage": ["en", "am"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Tebesa Dating", "operatingSystem": "ANDROID", "applicationCategory": "SocialNetworkingApplication", "softwareVersion": "1.0.9", "fileSize": "3.1MB", "downloadUrl": "https://tebesadating.github.io/tebesa-site/download/tebesa-dating.apk", "description": "Dating app for Ethiopia: swipe, match and chat in five languages.", "inLanguage": ["en", "am", "om", "ti", "so"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ETB"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Tebesa Dating?", "acceptedAnswer": {"@type": "Answer", "text": "A dating app for people in Ethiopia. You can use it inside Telegram, as an Android app, or in any web browser. You swipe, match and chat."}}, {"@type": "Question", "name": "Is Tebesa free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can create a profile, swipe (20 a day), match and chat for free. Tebesa Gold is optional."}}, {"@type": "Question", "name": "Do I need Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You sign in with your Telegram account, so you never create or remember a password."}}, {"@type": "Question", "name": "Will other people see my Telegram username?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your Telegram ID and username are never shown to other users."}}, {"@type": "Question", "name": "Is the Android app safe?", "acceptedAnswer": {"@type": "Answer", "text": "The APK is signed and its SHA-256 checksum is published on this page so you can verify it. It only needs internet access: no permission for your contacts, camera or location."}}, {"@type": "Question", "name": "Which languages does Tebesa support?", "acceptedAnswer": {"@type": "Answer", "text": "Amharic, English, Afaan Oromo, Tigrinya and Somali."}}, {"@type": "Question", "name": "How much does Tebesa Gold cost and how do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "50 ETB per day, 200 ETB per week or 600 ETB per month (150, 450 or 1,150 Telegram Stars). Pay with Telebirr or Telegram Stars."}}, {"@type": "Question", "name": "How do I delete my account?", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings in the app and choose delete account. Your profile and data are removed."}}, {"@type": "Question", "name": "Who can use Tebesa?", "acceptedAnswer": {"@type": "Answer", "text": "Only adults aged 18 and over."}}]}</script>
 </head>
 <body>
-
-<!-- ============ ENGLISH ============ -->
-<main class="wrap" lang="en">
-  <header class="hero">
-    <h1><span>Tebesa Dating</span><br>Dating on Telegram for Ethiopia</h1>
-    <p class="muted">Meet new people, match and chat. No app to download. Your Telegram ID and username stay private.</p>
-    <a class="btn" href="https://t.me/tebesadating_bot">Open in Telegram</a>
-    <a class="btn alt" href="https://tebesadating.github.io/tebesa-web/">Use on the web</a>
-  </header>
-
-  <section>
-    <h2>Why Tebesa?</h2>
-    <div class="card"><b>5 languages.</b> Use Tebesa in Amharic, English, Afaan Oromo, Tigrinya or Somali.</div>
-    <div class="card"><b>No app to download.</b> It runs inside Telegram, so you start in seconds.</div>
-    <div class="card"><b>Simple signup.</b> No long forms and no complicated registration.</div>
-    <div class="card"><b>Private by design.</b> Your Telegram ID and username are never visible to other users.</div>
-  </section>
-
-  <section>
-    <h2>How it works</h2>
-    <ol>
-      <li>Open <a href="https://t.me/tebesadating_bot">@tebesadating_bot</a> in Telegram.</li>
-      <li>Create your profile and pick your language.</li>
-      <li>Swipe through people near you.</li>
-      <li>When you both like each other, start chatting.</li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>Tebesa Gold</h2>
-    <ul>
-      <li>Unlimited swipes and likes</li>
-      <li>Undo your last swipe</li>
-      <li>See who liked you</li>
-      <li>Send up to 3 messages per day before matching</li>
-      <li>Stealth mode for more private browsing</li>
-    </ul>
-    <div class="prices">
-      <div class="price">Daily (1 day)<b>50 ETB</b><span class="muted">or 150 Stars</span></div>
-      <div class="price">Weekly (7 days)<b>200 ETB</b><span class="muted">or 450 Stars</span></div>
-      <div class="price">Monthly (30 days)<b>600 ETB</b><span class="muted">or 1,150 Stars</span></div>
-    </div>
-    <p class="muted" style="margin-top:12px">Pay with Telebirr or Telegram Stars.</p>
-  </section>
-
-  <section>
-    <h2>Frequently asked questions</h2>
-    <h3>What is Tebesa Dating?</h3>
-    <p>A dating bot and mini app inside Telegram. You swipe, match and chat without installing anything.</p>
-    <h3>Do I need to download an app?</h3>
-    <p>No. Just open the bot in Telegram.</p>
-    <h3>Will other users see my Telegram username?</h3>
-    <p>No. Your Telegram ID and username are never shown.</p>
-    <h3>Which languages are supported?</h3>
-    <p>Amharic, English, Afaan Oromo, Tigrinya and Somali.</p>
-    <h3>How do I pay for Gold?</h3>
-    <p>With Telebirr or Telegram Stars. Prices are 50, 200 and 600 ETB, or 150, 450 and 1,150 Stars.</p>
-    <h3>Is it for adults only?</h3>
-    <p>Yes. Tebesa is for people aged 18 and over.</p>
-  </section>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./" aria-label="Tebesa Dating"><img src="mark.svg" alt="" width="58" height="41"><span class="word" aria-hidden="true">besa</span></a>
+<nav class="nav-links" aria-label="Main"><a href="#features">Features</a><a href="#how">How it works</a><a href="#gold">Gold</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
+<div class="nav-act">
+<a class="lang" href="am/" hreflang="am" lang="am">አማርኛ</a>
+<a class="btn btn-ghost" href="https://tebesadating.github.io/tebesa-web/" rel="noopener">Log in</a>
+<a class="btn btn-sm" href="#download">Get the app</a>
+</div></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-in"><div class="hero-copy">
+<p class="eyebrow">Dating for Ethiopia · 18+</p>
+<h1>Where beautiful <span class="grad">Ethiopian hearts</span> meet.</h1>
+<p class="lead">Swipe, match and chat with people near you. Free to start, private by design, and available in five languages.</p>
+<div class="cta">
+<a class="btn btn-xl" href="download/tebesa-dating.apk" download><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="btn-t"><b>Download for Android</b><small>APK · 3.1 MB · Version 1.0.9</small></span></a>
+<a class="btn btn-ghost btn-lg" href="https://t.me/tebesadating_bot" rel="noopener">Open in Telegram</a>
+<a class="btn btn-ghost btn-lg" href="https://tebesadating.github.io/tebesa-web/" rel="noopener">Use on the web</a>
+</div>
+<ul class="chips"><li>5 languages</li><li>Free to start</li><li>Telegram ID never shown</li><li>Adults 18+</li></ul>
+</div>
+<div class="hero-art" aria-hidden="true"><div class="phone"><div class="notch"></div><div class="screen">
+<div class="mock-top"><span class="dot"></span><span class="bar"></span></div>
+<div class="mock-card"><div class="mock-photo"><div class="face"></div><div class="body"></div></div><div class="mock-info"><b>Selam, 27</b><span>Addis Ababa</span><div class="mock-tags"><i>Coffee</i><i>Music</i><i>Travel</i></div></div></div>
+<div class="mock-actions"><span class="x">✕</span><span class="h">♥</span></div>
+<div class="mock-toast">It&#x27;s a match!</div>
+</div></div></div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-h"><h2>Use Tebesa your way</h2><p>One account, the same matches and chats everywhere. Sign in with Telegram on any of them.</p></div><div class="grid3">
+<article class="card way"><h3>Telegram</h3><p>Open the bot and start in seconds. No download needed.</p><a class="btn btn-ghost btn-sm" href="https://t.me/tebesadating_bot" rel="noopener">Open in Telegram</a></article>
+<article class="card way"><h3>Android app</h3><p>A full app on your phone with a one-time Telegram sign-in.</p><a class="btn btn-ghost btn-sm" href="#download">Download APK</a></article>
+<article class="card way"><h3>Web</h3><p>Use Tebesa from any browser on your phone or computer.</p><a class="btn btn-ghost btn-sm" href="https://tebesadating.github.io/tebesa-web/" rel="noopener">Open the website</a></article>
+</div></div></section>
+<section class="sec alt" id="features"><div class="wrap"><div class="sec-h"><h2>Everything you need to meet someone real</h2><p>Simple, safe and built for how Ethiopians actually date.</p></div><div class="grid3">
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.3 8.7 3 5 6.5 5c2 0 3.6 1.1 5.5 3 1.9-1.9 3.5-3 5.5-3C21 5 22.700 8.700 21.300 11.900 19 16.400 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Swipe and match</h3><p>Browse profiles near you. When two people like each other, it is a match.</p></article>
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Real-time chat</h3><p>Message your matches right away. Block, report or unmatch anytime.</p></article>
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M12 3c3 3.500 3 14.500 0 18M12 3c-3 3.500-3 14.500 0 18M5 6.500h14M5 17.500h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Five languages</h3><p>Amharic, English, Afaan Oromo, Tigrinya and Somali.</p></article>
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.200 8.500-7 10-3.800-1.500-7-5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Private by design</h3><p>Your Telegram ID and username are never shown to other users.</p></article>
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.200 8.500-7 10-3.800-1.500-7-5-7-10V6l7-3zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Safety first</h3><p>Adults only. Report and block tools, and photos are checked for type and size.</p></article>
+<article class="card feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM3 11h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Pay your way</h3><p>Upgrade with Telebirr or Telegram Stars. No card needed.</p></article>
+</div></div></section>
+<section class="sec" id="how"><div class="wrap"><div class="sec-h"><h2>How it works</h2><p>You can be swiping in about a minute.</p></div><ol class="steps">
+<li class="step"><span class="num">1</span><div><h3>Sign in with Telegram</h3><p>Open the bot, the app or the website and sign in with your Telegram account.</p></div></li>
+<li class="step"><span class="num">2</span><div><h3>Create your profile</h3><p>Add your photos, a short bio and who you want to meet.</p></div></li>
+<li class="step"><span class="num">3</span><div><h3>Swipe</h3><p>Like or pass on people near you. Free members get 20 swipes a day.</p></div></li>
+<li class="step"><span class="num">4</span><div><h3>Match and chat</h3><p>When you both like each other, say hello.</p></div></li>
+</ol></div></section>
+<section class="sec alt"><div class="wrap"><div class="sec-h"><h2>Your privacy and safety come first</h2></div><div class="grid2">
+<article class="card"><h3>Your identity stays hidden</h3><p>Other users never see your Telegram ID or username.</p></article>
+<article class="card"><h3>You are in control</h3><p>Block anyone, report bad behaviour, or unmatch with one tap.</p></article>
+<article class="card"><h3>Delete your account</h3><p>You can delete your account and data from inside the app.</p></article>
+<article class="card"><h3>18 and over only</h3><p>Tebesa is for adults. Underage accounts are removed.</p></article>
+</div><p class="center"><a class="link" href="privacy.html">Read our Privacy Policy →</a></p></div></section>
+<section class="sec" id="gold"><div class="wrap"><div class="sec-h"><h2>Tebesa Gold</h2><p>Free members can swipe, match and chat. Go Gold for the full experience.</p></div><div class="gold"><ul class="ticks">
+<li>Unlimited swipes and likes</li><li>Undo your last swipe</li><li>See who liked you</li><li>Message up to 3 people a day before matching</li><li>Stealth mode for private browsing</li>
+</ul><div class="plans">
+<div class="plan"><h3>Daily</h3><p class="muted">1 day</p><p class="price">50 ETB</p><p class="muted">150 Stars</p></div>
+<div class="plan"><h3>Weekly</h3><p class="muted">7 days</p><p class="price">200 ETB</p><p class="muted">450 Stars</p></div>
+<div class="plan plan-best"><span class="badge">Best value</span><h3>Monthly</h3><p class="muted">30 days</p><p class="price">600 ETB</p><p class="muted">1,150 Stars</p></div>
+</div></div><p class="center muted">Pay with Telebirr or Telegram Stars inside the app.</p></div></section>
+<section class="sec dl" id="download"><div class="wrap"><div class="dl-box"><div class="dl-main">
+<img class="dl-mark" src="mark.svg" alt="" width="96" height="68">
+<h2>Download Tebesa for Android</h2><p>Get the app straight from this website. It is free.</p>
+<a class="btn btn-xl" href="download/tebesa-dating.apk" download><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="btn-t"><b>Download APK</b><small>Version 1.0.9 · 3.1 MB · Android 7 or newer</small></span></a>
+<p class="muted alt-line">Prefer not to install anything? Use Tebesa in Telegram or on the web. <a href="https://t.me/tebesadating_bot" rel="noopener">Telegram</a> · <a href="https://tebesadating.github.io/tebesa-web/" rel="noopener">Web</a></p>
+</div><div class="dl-side">
+<h3>How to install</h3><ol class="mini"><li>Tap Download APK and open the file when it finishes.</li><li>If Android asks, allow installs from this source (Settings → Install unknown apps).</li><li>Open Tebesa and tap Log in with Telegram. A 4-digit code appears.</li><li>Type that code on the Telegram page that opens. You are in.</li></ol>
+<h4>SHA-256 checksum</h4><code class="sha">940666118624128937c6db4eb0af0d01519b615a16486037568da61bcec4c0f9</code><p class="muted small">Use it to confirm your download is genuine.</p>
+</div></div></div></section>
+<section class="sec alt" id="faq"><div class="wrap narrow"><div class="sec-h"><h2>Frequently asked questions</h2></div>
+<details class="faq"><summary>What is Tebesa Dating?</summary><p>A dating app for people in Ethiopia. You can use it inside Telegram, as an Android app, or in any web browser. You swipe, match and chat.</p></details>
+<details class="faq"><summary>Is Tebesa free?</summary><p>Yes. You can create a profile, swipe (20 a day), match and chat for free. Tebesa Gold is optional.</p></details>
+<details class="faq"><summary>Do I need Telegram?</summary><p>Yes. You sign in with your Telegram account, so you never create or remember a password.</p></details>
+<details class="faq"><summary>Will other people see my Telegram username?</summary><p>No. Your Telegram ID and username are never shown to other users.</p></details>
+<details class="faq"><summary>Is the Android app safe?</summary><p>The APK is signed and its SHA-256 checksum is published on this page so you can verify it. It only needs internet access: no permission for your contacts, camera or location.</p></details>
+<details class="faq"><summary>Which languages does Tebesa support?</summary><p>Amharic, English, Afaan Oromo, Tigrinya and Somali.</p></details>
+<details class="faq"><summary>How much does Tebesa Gold cost and how do I pay?</summary><p>50 ETB per day, 200 ETB per week or 600 ETB per month (150, 450 or 1,150 Telegram Stars). Pay with Telebirr or Telegram Stars.</p></details>
+<details class="faq"><summary>How do I delete my account?</summary><p>Open Settings in the app and choose delete account. Your profile and data are removed.</p></details>
+<details class="faq"><summary>Who can use Tebesa?</summary><p>Only adults aged 18 and over.</p></details>
+</div></section>
 </main>
-
-<div class="wrap"><hr></div>
-
-<!-- ============ AMHARIC ============ -->
-<main class="wrap" lang="am">
-  <header class="hero">
-    <h1><span>Tebesa Dating</span><br>በቴሌግራም የፍቅር ጓደኛ መፈለጊያ</h1>
-    <p class="muted">አዳዲስ ሰዎችን ይተዋወቁ፣ ይጣመሩ እና ይወያዩ። ምንም መተግበሪያ ማውረድ አያስፈልግም። የቴሌግራም ID እና username በፍጹም አይታይም።</p>
-    <a class="btn" href="https://t.me/tebesadating_bot">በቴሌግራም ይክፈቱ</a>
-    <a class="btn alt" href="https://tebesadating.github.io/tebesa-web/">በድር ይጠቀሙ</a>
-  </header>
-
-  <section>
-    <h2>ለምን Tebesa?</h2>
-    <div class="card"><b>በ5 ቋንቋዎች።</b> አማርኛ፣ እንግሊዝኛ፣ ኦሮምኛ፣ ትግርኛ እና ሶማልኛ።</div>
-    <div class="card"><b>መተግበሪያ ማውረድ አያስፈልግም።</b> በቴሌግራም ውስጥ ይሰራል፣ በሰከንዶች ውስጥ ይጀምራሉ።</div>
-    <div class="card"><b>ቀላል ምዝገባ።</b> ረጅም ፎርም ወይም ውስብስብ ምዝገባ የለም።</div>
-    <div class="card"><b>ግላዊነትዎ የተጠበቀ ነው።</b> የቴሌግራም ID እና username ለሌሎች ተጠቃሚዎች በፍጹም አይታይም።</div>
-  </section>
-
-  <section>
-    <h2>እንዴት ይሰራል?</h2>
-    <ol>
-      <li>በቴሌግራም <a href="https://t.me/tebesadating_bot">@tebesadating_bot</a> ን ይክፈቱ።</li>
-      <li>ፕሮፋይልዎን ይፍጠሩ እና ቋንቋ ይምረጡ።</li>
-      <li>በአቅራቢያዎ ያሉ ሰዎችን ስዋይፕ ያድርጉ።</li>
-      <li>ሁለታችሁም ስትዋደዱ መወያየት ይጀምሩ።</li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>ጠበሳ ጎልድ (Tebesa Gold)</h2>
-    <ul>
-      <li>ገደብ የለሽ ስዋይፕ እና ውደታ</li>
-      <li>የመጨረሻውን ስዋይፕ መመለስ</li>
-      <li>ማን እንደወደደዎት ማየት</li>
-      <li>ከመጣመርዎ በፊት በቀን እስከ 3 መልእክት መላክ</li>
-      <li>ይበልጥ በስውር ለመመልከት ስውር ሁነታ</li>
-    </ul>
-    <div class="prices">
-      <div class="price">ዕለታዊ (1 ቀን)<b>50 ብር</b><span class="muted">ወይም 150 Stars</span></div>
-      <div class="price">ሳምንታዊ (7 ቀን)<b>200 ብር</b><span class="muted">ወይም 450 Stars</span></div>
-      <div class="price">ወርሃዊ (30 ቀን)<b>600 ብር</b><span class="muted">ወይም 1,150 Stars</span></div>
-    </div>
-    <p class="muted" style="margin-top:12px">በቴሌብር ወይም በቴሌግራም Stars መክፈል ይችላሉ።</p>
-  </section>
-
-  <section>
-    <h2>ተደጋጋሚ ጥያቄዎች</h2>
-    <h3>Tebesa Dating ምንድን ነው?</h3>
-    <p>በቴሌግራም ውስጥ የሚሰራ የፍቅር ጓደኛ መፈለጊያ ቦት ነው። ምንም ነገር ሳይጭኑ ስዋይፕ ያደርጋሉ፣ ይጣመራሉ እና ይወያያሉ።</p>
-    <h3>መተግበሪያ ማውረድ ያስፈልጋል?</h3>
-    <p>አያስፈልግም። ቦቱን በቴሌግራም ብቻ ይክፈቱ።</p>
-    <h3>የቴሌግራም username ለሌሎች ይታያል?</h3>
-    <p>አይታይም። የቴሌግራም ID እና username በፍጹም አይታይም።</p>
-    <h3>የትኞቹ ቋንቋዎች ይደገፋሉ?</h3>
-    <p>አማርኛ፣ እንግሊዝኛ፣ ኦሮምኛ፣ ትግርኛ እና ሶማልኛ።</p>
-    <h3>ለጎልድ እንዴት እከፍላለሁ?</h3>
-    <p>በቴሌብር ወይም በቴሌግራም Stars። ዋጋው 50፣ 200 እና 600 ብር ወይም 150፣ 450 እና 1,150 Stars ነው።</p>
-    <h3>ለአዋቂዎች ብቻ ነው?</h3>
-    <p>አዎ። Tebesa ዕድሜያቸው 18 እና ከዚያ በላይ ለሆኑ ብቻ ነው።</p>
-  </section>
-</main>
-
-<footer class="wrap">
-  <p><a href="https://t.me/tebesadating_bot">t.me/tebesadating_bot</a></p>
-  <p>18+ only · © Tebesa Dating</p>
-</footer>
-
-</body>
-</html>
-
+<footer class="foot"><div class="wrap foot-in">
+<div><span class="brand"><img src="mark.svg" alt="" width="58" height="41"><span class="word" aria-hidden="true">besa</span></span><p class="muted">Where beautiful Ethiopian hearts meet.</p></div>
+<nav aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="https://t.me/tebesadating_bot" rel="noopener">Telegram bot</a><a href="https://tebesadating.github.io/tebesa-web/" rel="noopener">Web app</a></nav>
+<p class="muted small copy">© 2026 Tebesa Dating. For adults 18+.</p>
+</div></footer>
+</body></html>
