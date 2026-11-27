@@ -197,3 +197,62 @@ h1{font-size:clamp(2.6rem,6.2vw,4.9rem);font-weight:600;letter-spacing:-.025em;l
   .foot nav{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card,.faq,.nav-links a{transition:none}}
+
+/* ==========================================================================
+   ATELIER v2 layer: matches the app (Midnight Forest, arches, keycap buttons).
+   CSS only. Same class names, no external fonts (CSP). Logo rules untouched.
+   ========================================================================== */
+:root{
+  --bg:#0A110F;--bg2:#101A17;--card:#121D1A;--card2:#1B2925;--line:rgba(232,182,82,.22);--hair:rgba(243,237,224,.09);
+  --text:#F3EDE0;--muted:#B5BDB4;--garnet:#D41F5C;--garnet2:#EE5A55;--gold:#E8B652;--link:#F2A07A;--green:#5FC48A;
+  --btn:linear-gradient(180deg,#EE5A55 0%,#D41F5C 100%);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif","Noto Serif Ethiopic","Abyssinica SIL",Georgia,serif;
+  --r:20px;--shadow:0 26px 50px -20px rgba(0,0,0,.7);--key:rgba(0,0,0,.34);
+}
+body{background:var(--bg)}
+.nav{background:rgba(10,17,15,.86)}
+.nav-links a:hover{border-bottom-color:var(--gold)}
+/* keycap buttons */
+.btn{border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 0 var(--key),0 14px 24px -10px rgba(212,31,92,.55);transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 5px 0 var(--key),0 18px 28px -10px rgba(212,31,92,.65)}
+.btn:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 1px 0 var(--key),0 6px 12px -8px rgba(212,31,92,.5)}
+.btn-ghost{background:transparent;border:1.5px solid var(--line);box-shadow:none}
+.btn-ghost:hover{background:rgba(232,182,82,.08);border-color:var(--gold);transform:none;box-shadow:none}
+.btn-xl{border-radius:20px}
+/* hero */
+.hero{background:radial-gradient(900px 560px at 88% 0%,rgba(232,182,82,.12),transparent 62%),radial-gradient(900px 620px at 0% 0%,rgba(31,90,70,.45),transparent 62%),var(--bg)}
+.chips li{border-radius:12px;background:rgba(243,237,224,.04)}
+/* phone: arched card like the app */
+.phone{border-radius:44px;background:#050908;box-shadow:0 0 0 2px #1d2b27,var(--shadow),0 0 100px rgba(31,90,70,.35)}
+.screen{background:linear-gradient(180deg,#121D1A,#0A110F);border-radius:34px}
+.mock-top .dot{border-radius:12px}
+.mock-card{border-radius:130px 130px 26px 26px;background:linear-gradient(165deg,#5a2a2e,#2a1417 60%,#150a0c);box-shadow:inset 0 0 0 1px rgba(243,237,224,.12)}
+.mock-card::after{display:none}
+.mock-info{margin:0 10px 10px;width:auto;padding:14px 14px 14px;border-radius:20px;background:rgba(10,17,15,.78);border:1px solid rgba(243,237,224,.16)}
+.mock-tags i{border-radius:9px}
+.mock-actions{gap:8px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:7px;width:fit-content;margin-inline:auto}
+.mock-actions span{border-radius:16px;background:var(--card2);border:0;width:48px;height:48px}
+.mock-actions .h{border-radius:18px;width:58px;height:58px;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 0 var(--key)}
+.mock-toast{background:#F3EDE0;color:#9E1448;border-radius:14px}
+/* sections: ruled editorial feel */
+.sec.alt{background:var(--bg2)}
+.sec-h h2{position:relative;padding-top:26px}
+.sec-h h2::before{content:"";position:absolute;left:50%;top:0;width:34px;height:8px;transform:translateX(-50%);background:var(--tilet) repeat-x center/16px 8px}
+.card,.step{background:var(--card);border-radius:20px 20px 8px 8px;box-shadow:0 3px 0 var(--hair)}
+.feat .ico{border-radius:50% 50% 12px 12px;background:rgba(232,182,82,.1)}
+.num{border-radius:50% 50% 10px 10px / 60% 60% 10px 10px;width:44px;height:50px}
+.ticks li::before{background:linear-gradient(180deg,#2E8B63,#1F5A46)}
+/* Gold = forest green, like the app */
+.plan{background:var(--card);border-radius:20px 20px 8px 8px;box-shadow:0 3px 0 var(--hair)}
+.plan-best{background:radial-gradient(120% 140% at 0% 0%,#1D6A4F 0%,#0F3B2E 55%,#0A2A21 100%);border-color:var(--line);box-shadow:0 22px 40px -18px rgba(10,60,45,.75)}
+.plan-best .muted{color:#CFE0D6}
+.badge{background:linear-gradient(180deg,#F3CB72,#D99A2B);color:#2B1B06;border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 0 rgba(0,0,0,.25)}
+/* download + faq + footer */
+.dl{background:radial-gradient(800px 420px at 50% 0%,rgba(31,90,70,.4),transparent 65%),var(--bg)}
+.dl-box{background:var(--card);border-radius:150px 150px 28px 28px / 60px 60px 28px 28px;border:1px solid var(--line)}
+.dl-side{background:var(--bg);border-radius:20px 20px 8px 8px}
+.sha{background:#060b09}
+.faq{border-radius:16px 16px 8px 8px;background:var(--card)}
+.faq[open]{border-color:var(--line)}
+.foot{background:#070d0b}
+@media (max-width:640px){.dl-box{border-radius:70px 70px 24px 24px / 40px 40px 24px 24px}}
