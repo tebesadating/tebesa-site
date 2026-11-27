@@ -256,3 +256,10 @@ body{background:var(--bg)}
 .faq[open]{border-color:var(--line)}
 .foot{background:#070d0b}
 @media (max-width:640px){.dl-box{border-radius:70px 70px 24px 24px / 40px 40px 24px 24px}}
+
+/* Logo sits on a white plate (as in the app) so its colours read correctly on the dark site */
+.brand{background:#fff;border-radius:14px;padding:5px 14px 7px 12px;box-shadow:0 2px 0 rgba(0,0,0,.25),0 10px 24px -12px rgba(0,0,0,.6)}
+.brand .word{margin-top:6px}
+.foot .brand{display:inline-flex}
+.nav-act .btn{white-space:nowrap}
+@media (max-width:640px){.brand{padding:3px 9px 5px 8px;border-radius:12px}.brand img{height:30px}.brand .word{font-size:1.6rem;margin-top:5px}.nav-act{gap:4px}.nav-act .btn-sm{padding:8px 14px}}
