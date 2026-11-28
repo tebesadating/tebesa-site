@@ -1,6 +1,6 @@
 # Tebesa Dating
 
-> Tebesa Dating is a private dating app for people in Ethiopia. Use it in Telegram, as an Android app (APK download on the website) or in any web browser. Sign-in is with Telegram, and users' Telegram ID and username are never visible to others. Available in Amharic, English, Afaan Oromo, Tigrinya and Somali. For adults 18+.
+> Tebesa Dating is a free Ethiopian dating app for singles in Addis Ababa, Adama, Hawassa, Bahir Dar, Mekelle, Dire Dawa and all of Ethiopia. Use it in Telegram, as an Android app (APK download on the website) or in any web browser. Sign-in is with Telegram, and users' Telegram ID and username are never visible to others. Available in Amharic, English, Afaan Oromo, Tigrinya and Somali. For adults 18+.
 
 ## Links
 - [Website (English)](https://tebesadating.com/): features, Android download, pricing and FAQ
