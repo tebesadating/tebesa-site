@@ -263,3 +263,7 @@ body{background:var(--bg)}
 .foot .brand{display:inline-flex}
 .nav-act .btn{white-space:nowrap}
 @media (max-width:640px){.brand{padding:3px 9px 5px 8px;border-radius:12px}.brand img{height:30px}.brand .word{font-size:1.6rem;margin-top:5px}.nav-act{gap:4px}.nav-act .btn-sm{padding:8px 14px}}
+
+/* seo guide pages */
+.sec .narrow>p+.ticks,.sec .narrow>p+p{margin-top:14px}
+.sec .narrow>.faq+.faq{margin-top:0}
