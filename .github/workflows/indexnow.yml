@@ -1,0 +1,50 @@
+# Tells Bing, Yandex and other IndexNow search engines when pages change.
+# On every push to main: sends the pages that changed in that push.
+# Run it by hand (Actions → IndexNow → Run workflow) to send every page in the sitemap.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        if: github.event_name == 'push'
+        run: sleep 120
+      - name: Send changed pages to IndexNow
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          SITE=https://tebesadating.com
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          if [ "$EVENT" = "workflow_dispatch" ] || ! git rev-parse -q --verify HEAD~1 >/dev/null; then
+            grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > urls.txt
+          else
+            git diff --name-only HEAD~1 HEAD -- '*.html' \
+              | grep -vE '^(app|tools|join|login|404)|^yandex_|^google' \
+              | sed -E 's#(^|/)index\.html$#\1#; s#^#'"$SITE"'/#' > urls.txt || true
+          fi
+          # only pages that are in the sitemap (skips redirects and private pages)
+          grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > allowed.txt
+          grep -Fxf allowed.txt urls.txt > send.txt || true
+          echo "Sending $(wc -l < send.txt) URLs"; cat send.txt
+          [ -s send.txt ] || exit 0
+          python3 - "$KEY" <<'PY'
+          import json,sys,urllib.request
+          key=sys.argv[1]; urls=open('send.txt').read().split()
+          body=json.dumps({"host":"tebesadating.com","key":key,"keyLocation":f"https://tebesadating.com/{key}.txt","urlList":urls}).encode()
+          r=urllib.request.Request("https://api.indexnow.org/indexnow",body,{"Content-Type":"application/json; charset=utf-8"})
+          try:
+              print("IndexNow answered", urllib.request.urlopen(r,timeout=30).status)
+          except urllib.error.HTTPError as e:
+              print("IndexNow answered", e.code, e.read()[:300]); sys.exit(e.code not in (200,202))
+          PY
